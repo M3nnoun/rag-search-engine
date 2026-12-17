@@ -1,0 +1,46 @@
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights:  27%|##7       | 28/103 [00:00<00:00, 278.85it/s]
+Loading weights: 100%|##########| 103/103 [00:00<00:00, 669.18it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]
+Batches: 100%|##########| 1/1 [00:00<00:00,  8.30it/s]
+Batches: 100%|##########| 1/1 [00:00<00:00,  8.28it/s]
+Answer the query below and give information based on the provided documents.
+
+The answer should be tailored to users of Webflyx, a movie streaming service.
+If not enough information is available to provide a good answer, say so, but give the best answer possible while citing the sources available.
+
+Query: who are the main characters in jurassic park?
+
+Documents:
+-Id: 54 /nsemantic_rank : 1/nkeyword_rank : 1/nrrf_score : 0.03278688524590164/ntitle : Jurassic Park/ndescription : Industrialist John Hammond and his bioengineering company, InGen, have created a theme park called J/n-Id: 2769 /nsemantic_rank : 5/nkeyword_rank : 18/nrrf_score : 0.028205128205128206/ntitle : Mike and Dave Need Wedding Dates/ndescription : The film starts with Mike Stangle (Adam Devine) trying to sell liquor to a bar owner named Randy (Ma/n-Id: 1319 /nsemantic_rank : 13/nkeyword_rank : 27/nrrf_score : 0.02519288301054952/ntitle : The Last of the Finest/ndescription : The film opens at Canyon Park where narcotics cop Frank Daly (Dennehy) is coaching his partners Wayn/n-Id: 3706 /nsemantic_rank : 6/nkeyword_rank : 112/nrrf_score : 0.020965468639887245/ntitle : One Day/ndescription : The movie plays out over the years, all featuring one day, July 15th.The story opens briefly on July/n-Id: 4430 /nsemantic_rank : 156/nkeyword_rank : 2/nrrf_score : 0.020758661887694145/ntitle : House II: The Second Story/ndescription : Young urban professionals Jesse (Arye Gross) and his girlfriend Kate (Lar Park Lincoln) move into an/n-Id: 3301 /nsemantic_rank : 83/nkeyword_rank : 15/nrrf_score : 0.020326340326340328/ntitle : Tokyo Babiron/ndescription : The plot is told in a series of substories, published monthly or as 2-3 per volume. While it begins /n-Id: 11 /nsemantic_rank : 78/nkeyword_rank : 24/nrrf_score : 0.019151138716356108/ntitle : Pee-wee's Playhouse/ndescription : The premise of the show was that host Pee-wee Herman went to play in a fantastic house (situated in /n-Id: 2543 /nsemantic_rank : 4/nkeyword_rank : 289/nrrf_score : 0.018490329512893984/ntitle : A Claymation Christmas Celebration/ndescription : Situated in a facsimile of London's Christmas Square, the special is co-hosted by Rex (Johnny Counte/n-Id: 4174 /nsemantic_rank : 508/nkeyword_rank : 4/nrrf_score : 0.01738556338028169/ntitle : Heavy Rain/ndescription : === Characters ===
+There are four main playable characters. The player controls one character at a t/n-Id: 3940 /nsemantic_rank : 355/nkeyword_rank : 8/nrrf_score : 0.017115520907158045/ntitle : The Avengers: Earth's Mightiest Heroes/ndescription : === Season One ===
+As 75 of the world's most dangerous super-villains are mysteriously freed en mass/n
+
+Instructions:
+- Provide a comprehensive answer that addresses the query
+- Cite sources in the format [1], [2], etc. when referencing information
+- If sources disagree, mention the different viewpoints
+- If the answer isn't in the provided documents, say "I don't have enough information"
+- Be direct and informative
+
+Answer:
+Search Results:
+- Jurassic Park
+- Mike and Dave Need Wedding Dates
+- The Last of the Finest
+- One Day
+- House II: The Second Story
+- Tokyo Babiron
+- Pee-wee's Playhouse
+- A Claymation Christmas Celebration
+- Heavy Rain
+- The Avengers: Earth's Mightiest Heroes
+RAG Response:
+Based on the provided documents, only one entry references *Jurassic Park* [5], which states: "Industrialist John Hammond and his bioengineering company, InGen, have created a theme park called J" [5]. This description does not list or describe any of the film's main characters. No other documents in the set contain information about *Jurassic Park* characters.
+
+Since the available sources do not provide enough information to identify the main characters, I cannot give a definitive answer from these documents alone.
+
+**I don't have enough information** to answer the query based on the provided sources. [5]

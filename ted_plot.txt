@@ -1,0 +1,11 @@
+    first atteps:
+
+    def chunk_text(text:str,chunk_size:int)->list[str]:
+    chunks=[]
+    start_from=0
+    for end_chunk in range(0,len(text),chunk_size):
+        chunks.append(text[start_from:end_chunk])
+        start_from=end_chunk
+    return chunks
+
+    aftter know ing that i dould split by the whitespaces , not any carters
